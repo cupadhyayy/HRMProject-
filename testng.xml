@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="HRM Test Suite">
+    <test name="HRM Automation Tests">
+        <classes>
+            <class name="tests.LoginTests"/>
+            <class name="tests.AdminTests"/>
+        </classes>
+    </test>
+</suite>
